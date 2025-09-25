@@ -29,7 +29,7 @@ When I’m not knee-deep in logs or spinning up clusters, you can usually find m
 - 🐍 **Python** — scripting, automation, backend services  
 - 🌐 Full-stack with **Next.js, React, TypeScript, Tailwind CSS**  
 - 🗄️ Databases: **PostgreSQL, MySQL, Supabase**  
-- ☁️ Cloud & DevOps: **AWS (EC2, Lambda, S3), Docker, Kubernetes, CI/CD**  
+- ☁️ Cloud & DevOps: **AWS, Docker, Kubernetes, CI/CD**  
 
 ---
 
